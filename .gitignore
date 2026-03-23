@@ -1,0 +1,22 @@
+# Ignore IDE and OS files
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Maven
+jfs_backend/target/
+jfs_backend/*.log
+jfs_backend/build.log
+jfs_backend/build2.log
+jfs_backend/compile.log
+
+# Node.js
+jfs-frontend/node_modules/
+jfs-frontend/dist/
+jfs-frontend/.env
+
+# Environment / secrets
+*.env
+.env.local
